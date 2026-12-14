@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Tỷ lệ giữ chân tuần 4 theo đợt (W4 Retention), hiện 20% ở Đợt 3 (tụt mạnh từ 37% Đợt 1 và 34% Đợt 2), màu ĐỎ.
+- Luật chạy đầu tiên: Luật 2, vì tổng chi phí AI phân bổ mỗi người trả tiền trong Khối 2 là 64.885đ/tháng trên 610 người trả tiền, vượt ngưỡng đỏ 46.500đ/tháng xuyên suốt tháng đầu (trong khi Luật 1 của L1 mới đỏ 1 đợt nên chưa đủ khung 2 đợt liên tiếp).
+- Tôi sẽ KHÔNG: đổ thêm ngân sách quảng cáo kéo đăng ký miễn phí mới hoặc mở rộng hạn mức gói miễn phí khi tổng chi phí AI trên mỗi người trả tiền chưa giảm về ≤ 46.500đ/tháng.
